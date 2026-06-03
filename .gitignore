@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Large data, models, results, logs, slurm (not tracked)
+data/
+models/
+results/
+logs/
+slurm/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large binary/data file types (safety net)
+*.pkl
+*.parquet
+*.csv
